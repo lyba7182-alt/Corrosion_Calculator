@@ -1,0 +1,47 @@
+material,category,density_g_cm3,atomic_weight_g_mol,valence_n
+Carbon Steel (AISI 1010),Carbon Steel,7.87,55.85,2
+Carbon Steel (AISI 1018),Carbon Steel,7.87,55.85,2
+Carbon Steel (AISI 1045),Carbon Steel,7.85,55.85,2
+Carbon Steel (A36),Carbon Steel,7.85,55.85,2
+Cast Iron (Gray),Cast Iron,7.15,55.85,2
+Cast Iron (Ductile),Cast Iron,7.10,55.85,2
+Ni-Resist Type 1,Cast Iron,7.30,56.20,2
+Weathering Steel (Corten A),Low Alloy Steel,7.85,55.85,2
+Alloy Steel (AISI 4140),Low Alloy Steel,7.85,55.85,2
+Alloy Steel (AISI 4340),Low Alloy Steel,7.85,55.85,2
+Chrome-Moly Steel (P11),Low Alloy Steel,7.85,55.80,2
+Chrome-Moly Steel (P22),Low Alloy Steel,7.85,55.75,2
+Stainless Steel (304),Austenitic SS,8.00,55.40,2
+Stainless Steel (304L),Austenitic SS,8.00,55.40,2
+Stainless Steel (316),Austenitic SS,8.00,55.50,2
+Stainless Steel (316L),Austenitic SS,8.00,55.50,2
+Stainless Steel (321),Austenitic SS,8.00,55.45,2
+Stainless Steel (347),Austenitic SS,8.00,55.45,2
+Stainless Steel (904L),Super Austenitic SS,8.00,56.10,2
+Stainless Steel (410),Martensitic SS,7.75,55.30,2
+Stainless Steel (420),Martensitic SS,7.75,55.30,2
+Stainless Steel (430),Ferritic SS,7.75,55.25,2
+Duplex Stainless (2205),Duplex SS,7.80,55.60,2
+Super Duplex (2507),Duplex SS,7.80,55.75,2
+Aluminum (1100),Aluminum Alloy,2.71,26.98,3
+Aluminum (2024-T3),Aluminum Alloy,2.78,27.30,3
+Aluminum (3003),Aluminum Alloy,2.73,27.05,3
+Aluminum (5052),Aluminum Alloy,2.68,26.92,3
+Aluminum (5083),Aluminum Alloy,2.66,26.90,3
+Aluminum (6061-T6),Aluminum Alloy,2.70,26.98,3
+Aluminum (7075-T6),Aluminum Alloy,2.81,27.50,3
+Copper (C11000 ETP),Copper,8.94,63.55,2
+Red Brass (C23000),Copper Alloy,8.75,63.80,2
+Cartridge Brass (C26000),Copper Alloy,8.53,64.10,2
+Naval Brass (C46400),Copper Alloy,8.41,64.30,2
+Phosphor Bronze (C51000),Copper Alloy,8.86,64.90,2
+Aluminum Bronze (C95400),Copper Alloy,7.45,59.80,2
+Cupronickel 90-10 (C70600),Copper-Nickel,8.94,63.05,2
+Cupronickel 70-30 (C71500),Copper-Nickel,8.94,62.10,2
+Nickel 200,Nickel Alloy,8.89,58.69,2
+Monel 400,Nickel-Copper,8.80,60.15,2
+Inconel 625,Nickel-Chromium,8.44,59.50,3
+Hastelloy C-276,Nickel-Molybdenum,8.89,61.20,3
+Titanium (Grade 2),Titanium,4.51,47.87,4
+Zinc (Pure),Zinc,7.14,65.38,2
+Magnesium (AZ31B),Magnesium Alloy,1.77,24.31,2

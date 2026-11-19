@@ -1,0 +1,46 @@
+env_id,environment,temp_c,ph,chloride_ppm,dissolved_o2_ppm,conductivity_ms_cm,flow_regime
+ENV-01,Seawater (Surface Tropical),28,8.2,19500,6.8,54,Moderate Flow
+ENV-02,Seawater (North Sea Cold),10,8,19000,9.2,38,Turbulent
+ENV-03,Seawater (Stagnant Deep),5,7.6,19200,2.1,33.5,Stagnant
+ENV-04,Brackish Estuary Water,20,7.5,8500,7.4,24,Low Flow
+ENV-05,Aerated Tap Water,22,7.2,45,8.4,0.45,Low Flow
+ENV-06,Deaerated Boiler Feedwater,85,9.2,2,0.01,0.02,High Flow
+ENV-07,Cooling Tower Recirculating,35,7.8,320,6.5,2.1,Turbulent
+ENV-08,Distilled Water (Aerated),25,6.8,0.5,8.1,0.005,Static
+ENV-09,Acidic Mine Drainage,18,2.8,120,5.5,6.8,Low Flow
+ENV-10,HCl Solution (0.1M),25,1.1,3545,6.2,39.1,Static
+ENV-11,HCl Solution (1.0M),25,0.1,35450,5.8,330,Static
+ENV-12,H2SO4 Solution (0.5M),25,0.3,0,5.9,198,Static
+ENV-13,H2SO4 Solution (5% Hot),60,0.2,0,3.2,240,Moderate Flow
+ENV-14,HNO3 Solution (10%),25,0.5,0,7.5,310,Static
+ENV-15,Acetic Acid (5%),30,2.9,10,6.1,1.35,Static
+ENV-16,Phosphoric Acid (20%),40,1.2,15,5,115,Low Flow
+ENV-17,NaOH Solution (1.0M),25,13.8,5,4.5,175,Static
+ENV-18,NaOH Solution (10% Hot),70,14,20,1.8,340,Moderate Flow
+ENV-19,NaCl Brine (3.5% Lab),25,7,21200,7.8,52.5,Static
+ENV-20,NaCl Brine (10% Concentrated),30,6.9,60600,6.1,126,Low Flow
+ENV-21,NaCl Brine (Hot 60C),60,6.8,21200,3.9,84,Moderate Flow
+ENV-22,Sour Brine (H2S + CO2),45,4.2,35000,0,78,Turbulent
+ENV-23,Sweet Oilfield Brine (CO2),50,4.8,28000,0,65,Turbulent
+ENV-24,Soil (Dry Sandy),25,7.1,30,18,0.08,Static
+ENV-25,Soil (Moist Loam),18,6.5,180,4.2,1.8,Static
+ENV-26,Soil (Wet Clay Anaerobic),15,5.8,650,0.3,8.5,Static
+ENV-27,Soil (Saline Marsh),22,7.4,12000,1.5,32,Static
+ENV-28,Concrete Pore Solution,25,12.6,100,4,9.5,Static
+ENV-29,Chloride-Contaminated Concrete,25,11.2,4500,3.8,14.2,Static
+ENV-30,Rural Atmosphere,20,6.4,5,20.9,0.03,Natural Air
+ENV-31,Urban Atmosphere,24,5.6,25,20.9,0.09,Natural Air
+ENV-32,Industrial SO2 Atmosphere,28,4.5,60,20.9,0.22,Natural Air
+ENV-33,Marine Coastal Atmosphere,27,7.6,450,20.9,0.45,Windy
+ENV-34,Ammonia Solution (5%),25,11.6,5,6.8,1.1,Static
+ENV-35,Ferric Chloride (6% ASTM G48),25,1.6,39000,6.5,48,Static
+ENV-36,Ferric Chloride (6% Hot),50,1.5,39000,4.8,68,Static
+ENV-37,Simulated Body Fluid (SBF),37,7.4,5200,5.2,16.5,Low Flow
+ENV-38,Artificial Saliva,37,6.7,950,5.8,4.2,Low Flow
+ENV-39,Synthetic Acid Rain,20,4.1,15,8.5,0.18,Dripping
+ENV-40,Desalination Reject Brine,42,7.9,38000,4.5,88,High Flow
+ENV-41,Geothermal Brine,90,5.5,14000,0.05,55,High Flow
+ENV-42,Ethanol Fuel Blend (E85),25,6.2,12,7.2,0.01,Low Flow
+ENV-43,Jet Fuel Water Bottom,25,5.9,85,4.1,0.35,Static
+ENV-44,Kraft Pulp Liquor,75,13.2,1200,0.2,190,Moderate Flow
+ENV-45,Hypochlorite Bleach (500 ppm),25,8.5,1800,7.9,3.4,Low Flow

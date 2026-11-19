@@ -1,0 +1,46 @@
+run_id,material,environment,e_corr_v_sce,i_corr_a_cm2,beta_a_v_dec,beta_c_v_dec,rp_ohm_cm2
+EC-01,Carbon Steel (AISI 1018),Aerated Tap Water,-0.625,0.0000280,0.085,0.110,740
+EC-02,Carbon Steel (AISI 1018),NaCl Brine (3.5% Lab),-0.645,0.0000480,0.075,0.120,418
+EC-03,Carbon Steel (AISI 1018),HCl Solution (0.1M),-0.530,0.0004200,0.068,0.095,41
+EC-04,Carbon Steel (AISI 1018),Seawater (Surface Tropical),-0.660,0.0000620,0.070,0.130,319
+EC-05,Carbon Steel (A36),Soil (Moist Loam),-0.680,0.0000190,0.090,0.115,1150
+EC-06,Carbon Steel (A36),Concrete Pore Solution,-0.190,0.0000008,0.140,0.120,35100
+EC-07,Carbon Steel (A36),Chloride-Contaminated Concrete,-0.510,0.0000240,0.085,0.110,865
+EC-08,Carbon Steel (AISI 1045),Sweet Oilfield Brine (CO2),-0.675,0.0001450,0.065,0.105,120
+EC-09,Weathering Steel (Corten A),Synthetic Acid Rain,-0.580,0.0000210,0.088,0.112,1020
+EC-10,Cast Iron (Gray),Seawater (Stagnant Deep),-0.705,0.0000510,0.078,0.125,408
+EC-11,Cast Iron (Ductile),Soil (Wet Clay Anaerobic),-0.720,0.0000340,0.082,0.118,618
+EC-12,Alloy Steel (AISI 4140),H2SO4 Solution (0.5M),-0.515,0.0006800,0.062,0.090,23
+EC-13,Chrome-Moly Steel (P22),Geothermal Brine,-0.630,0.0001900,0.074,0.108,100
+EC-14,Stainless Steel (304),Aerated Tap Water,-0.110,0.0000004,0.160,0.120,74500
+EC-15,Stainless Steel (304),Seawater (Surface Tropical),-0.165,0.0000022,0.145,0.115,12600
+EC-16,Stainless Steel (304),Ferric Chloride (6% ASTM G48),-0.210,0.0001800,0.060,0.110,93
+EC-17,Stainless Steel (316),Seawater (Surface Tropical),-0.115,0.0000009,0.155,0.120,32600
+EC-18,Stainless Steel (316L),Simulated Body Fluid (SBF),-0.095,0.0000003,0.165,0.125,103000
+EC-19,Stainless Steel (316L),H2SO4 Solution (0.5M),-0.340,0.0000180,0.095,0.105,1200
+EC-20,Stainless Steel (904L),H2SO4 Solution (5% Hot),-0.180,0.0000045,0.130,0.110,5750
+EC-21,Duplex Stainless (2205),NaCl Brine (Hot 60C),-0.105,0.0000007,0.160,0.120,42500
+EC-22,Super Duplex (2507),Desalination Reject Brine,-0.080,0.0000004,0.170,0.125,78000
+EC-23,Stainless Steel (410),NaCl Brine (3.5% Lab),-0.460,0.0000390,0.080,0.115,525
+EC-24,Stainless Steel (430),Synthetic Acid Rain,-0.240,0.0000035,0.135,0.115,7680
+EC-25,Aluminum (1100),Distilled Water (Aerated),-0.690,0.0000011,0.120,0.140,25500
+EC-26,Aluminum (6061-T6),Seawater (Surface Tropical),-0.785,0.0000140,0.095,0.135,1730
+EC-27,Aluminum (6061-T6),NaOH Solution (1.0M),-1.380,0.0024000,0.085,0.120,9
+EC-28,Aluminum (5083),Seawater (North Sea Cold),-0.810,0.0000065,0.110,0.140,4110
+EC-29,Aluminum (2024-T3),NaCl Brine (3.5% Lab),-0.720,0.0000290,0.088,0.130,785
+EC-30,Aluminum (7075-T6),Marine Coastal Atmosphere,-0.745,0.0000180,0.092,0.128,1290
+EC-31,Copper (C11000 ETP),Seawater (Surface Tropical),-0.355,0.0000082,0.090,0.105,2580
+EC-32,Copper (C11000 ETP),Aerated Tap Water,-0.220,0.0000024,0.105,0.115,9900
+EC-33,Copper (C11000 ETP),Ammonia Solution (5%),-0.440,0.0001600,0.075,0.110,121
+EC-34,Cartridge Brass (C26000),Cooling Tower Recirculating,-0.380,0.0000150,0.088,0.112,1430
+EC-35,Naval Brass (C46400),Seawater (Surface Tropical),-0.370,0.0000061,0.095,0.115,3710
+EC-36,Aluminum Bronze (C95400),Brackish Estuary Water,-0.310,0.0000038,0.105,0.120,6400
+EC-37,Cupronickel 90-10 (C70600),Seawater (Surface Tropical),-0.275,0.0000029,0.115,0.125,8960
+EC-38,Cupronickel 70-30 (C71500),Desalination Reject Brine,-0.245,0.0000021,0.120,0.130,12900
+EC-39,Nickel 200,NaOH Solution (10% Hot),-0.195,0.0000016,0.135,0.120,17300
+EC-40,Monel 400,Seawater (Surface Tropical),-0.135,0.0000014,0.140,0.125,20500
+EC-41,Inconel 625,Geothermal Brine,-0.075,0.0000005,0.165,0.130,63500
+EC-42,Hastelloy C-276,HCl Solution (1.0M),-0.065,0.0000028,0.150,0.120,10400
+EC-43,Titanium (Grade 2),Seawater (Surface Tropical),-0.045,0.0000002,0.180,0.140,171000
+EC-44,Zinc (Pure),Seawater (Surface Tropical),-1.030,0.0000550,0.065,0.145,355
+EC-45,Magnesium (AZ31B),NaCl Brine (3.5% Lab),-1.580,0.0004900,0.075,0.160,45

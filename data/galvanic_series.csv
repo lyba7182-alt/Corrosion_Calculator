@@ -1,0 +1,46 @@
+rank,material,potential_v_sce,state,activity_class
+1,Graphite,+0.25,Active/Inert,Most Noble (Cathodic)
+2,Platinum,+0.20,Noble,Most Noble (Cathodic)
+3,Gold,+0.18,Noble,Most Noble (Cathodic)
+4,Titanium (Grade 2),-0.05,Passive,Noble / Passive
+5,Hastelloy C-276,-0.06,Passive,Noble / Passive
+6,Inconel 625,-0.07,Passive,Noble / Passive
+7,Super Duplex (2507),-0.08,Passive,Noble / Passive
+8,Stainless Steel (904L),-0.09,Passive,Noble / Passive
+9,Duplex Stainless (2205),-0.10,Passive,Noble / Passive
+10,Stainless Steel (316L),-0.11,Passive,Noble / Passive
+11,Stainless Steel (316),-0.12,Passive,Noble / Passive
+12,Monel 400,-0.13,Passive,Noble / Passive
+13,Stainless Steel (304L),-0.14,Passive,Passive
+14,Stainless Steel (304),-0.15,Passive,Passive
+15,Stainless Steel (321),-0.16,Passive,Passive
+16,Silver,-0.17,Noble,Passive
+17,Nickel 200,-0.18,Passive,Passive
+18,Stainless Steel (430),-0.22,Passive,Moderately Passive
+19,Cupronickel 70-30 (C71500),-0.25,Filmed,Intermediate
+20,Cupronickel 90-10 (C70600),-0.28,Filmed,Intermediate
+21,Stainless Steel (410),-0.30,Passive,Intermediate
+22,Aluminum Bronze (C95400),-0.32,Filmed,Intermediate
+23,Phosphor Bronze (C51000),-0.34,Filmed,Intermediate
+24,Copper (C11000 ETP),-0.36,Filmed,Intermediate
+25,Red Brass (C23000),-0.37,Filmed,Intermediate
+26,Naval Brass (C46400),-0.39,Filmed,Intermediate
+27,Cartridge Brass (C26000),-0.40,Filmed,Intermediate
+28,Tin,-0.45,Filmed,Intermediate
+29,Lead,-0.50,Filmed,Intermediate
+30,Stainless Steel (316 - Active),-0.52,Active (Pitting),Active
+31,Stainless Steel (304 - Active),-0.55,Active (Pitting),Active
+32,Stainless Steel (410 - Active),-0.58,Active,Active
+33,Ni-Resist Type 1,-0.60,Active,Active
+34,Weathering Steel (Corten A),-0.64,Active,Active
+35,Alloy Steel (AISI 4140),-0.66,Active,Active
+36,Carbon Steel (AISI 1045),-0.67,Active,Active
+37,Carbon Steel (AISI 1018),-0.68,Active,Active
+38,Carbon Steel (A36),-0.69,Active,Active
+39,Cast Iron (Ductile),-0.70,Active,Active
+40,Cast Iron (Gray),-0.71,Active,Active
+41,Aluminum (2024-T3),-0.73,Active,Active (Anodic)
+42,Aluminum (6061-T6),-0.79,Active,Active (Anodic)
+43,Aluminum (5083),-0.82,Active,Active (Anodic)
+44,Zinc (Pure),-1.03,Active,Sacrificial Anode
+45,Magnesium (AZ31B),-1.60,Active,Most Anodic

@@ -1,0 +1,46 @@
+couple_id,anode,cathode,environment,area_ratio_c_to_a,delta_e_v,severity
+GC-01,Zinc (Pure),Carbon Steel (AISI 1018),Seawater (Surface Tropical),4.0,0.35,Sacrificial Protection
+GC-02,Magnesium (AZ31B),Carbon Steel (A36),Soil (Moist Loam),10.0,0.91,Sacrificial Protection
+GC-03,Carbon Steel (AISI 1018),Copper (C11000 ETP),Aerated Tap Water,5.0,0.32,High
+GC-04,Carbon Steel (AISI 1018),Stainless Steel (316),Seawater (Surface Tropical),8.0,0.56,Severe
+GC-05,Aluminum (6061-T6),Stainless Steel (304),Marine Coastal Atmosphere,3.0,0.64,High
+GC-06,Aluminum (6061-T6),Copper (C11000 ETP),Cooling Tower Recirculating,2.0,0.43,Severe
+GC-07,Carbon Steel (A36),Graphite,Seawater (Surface Tropical),6.0,0.94,Catastrophic
+GC-08,Cartridge Brass (C26000),Monel 400,Seawater (North Sea Cold),1.5,0.27,Moderate
+GC-09,Carbon Steel (AISI 1045),Titanium (Grade 2),Seawater (Surface Tropical),4.0,0.62,Severe
+GC-10,Aluminum (5083),Cupronickel 90-10 (C70600),Brackish Estuary Water,2.5,0.54,High
+GC-11,Zinc (Pure),Copper (C11000 ETP),Aerated Tap Water,1.0,0.67,Sacrificial (Rapid)
+GC-12,Cast Iron (Gray),Stainless Steel (304),Seawater (Stagnant Deep),3.0,0.56,High (Graphitization)
+GC-13,Aluminum (2024-T3),Titanium (Grade 2),Marine Coastal Atmosphere,2.0,0.68,High
+GC-14,Carbon Steel (AISI 1018),Cupronickel 70-30 (C71500),Seawater (North Sea Cold),5.0,0.43,Severe
+GC-15,Stainless Steel (410),Stainless Steel (316),NaCl Brine (3.5% Lab),4.0,0.18,Moderate
+GC-16,Aluminum (1100),Carbon Steel (AISI 1018),Rural Atmosphere,1.0,0.11,Low
+GC-17,Magnesium (AZ31B),Aluminum (6061-T6),NaCl Brine (3.5% Lab),3.0,0.81,Severe
+GC-18,Carbon Steel (AISI 1018),Inconel 625,Sour Brine (H2S + CO2),6.0,0.61,Severe
+GC-19,Naval Brass (C46400),Titanium (Grade 2),Desalination Reject Brine,2.0,0.34,Moderate
+GC-20,Aluminum (7075-T6),Stainless Steel (316L),Marine Coastal Atmosphere,4.0,0.62,Severe
+GC-21,Carbon Steel (A36),Nickel 200,NaOH Solution (1.0M),2.0,0.50,Moderate
+GC-22,Zinc (Pure),Aluminum (5083),Seawater (Surface Tropical),2.0,0.21,Sacrificial Protection
+GC-23,Cast Iron (Ductile),Copper (C11000 ETP),Soil (Wet Clay Anaerobic),3.5,0.35,High
+GC-24,Alloy Steel (AISI 4140),Hastelloy C-276,HCl Solution (0.1M),5.0,0.60,Severe
+GC-25,Copper (C11000 ETP),Platinum,H2SO4 Solution (0.5M),1.0,0.56,High
+GC-26,Aluminum (3003),Stainless Steel (304),Aerated Tap Water,2.0,0.63,Moderate
+GC-27,Carbon Steel (AISI 1018),Carbon Steel (A36),Soil (Moist Loam),1.0,0.01,Negligible
+GC-28,Weathering Steel (Corten A),Stainless Steel (316),Industrial SO2 Atmosphere,2.5,0.52,Moderate
+GC-29,Phosphor Bronze (C51000),Monel 400,Seawater (Surface Tropical),1.5,0.21,Low to Moderate
+GC-30,Aluminum (6061-T6),Graphite,Marine Coastal Atmosphere,5.0,1.04,Severe
+GC-31,Carbon Steel (AISI 1018),Aluminum Bronze (C95400),Brackish Estuary Water,3.0,0.36,High
+GC-32,Stainless Steel (430),Duplex Stainless (2205),Cooling Tower Recirculating,2.0,0.12,Low
+GC-33,Zinc (Pure),Stainless Steel (316),Seawater (Surface Tropical),10.0,0.91,Rapid Anode Loss
+GC-34,Copper (C11000 ETP),Silver,Distilled Water (Aerated),1.0,0.19,Low
+GC-35,Carbon Steel (AISI 1018),Stainless Steel (304),Chloride-Contaminated Concrete,4.0,0.53,High
+GC-36,Aluminum (5052),Cupronickel 70-30 (C71500),Seawater (Surface Tropical),3.0,0.56,Severe
+GC-37,Alloy Steel (AISI 4340),Titanium (Grade 2),Hydraulic / Jet Fuel Water,2.0,0.61,Moderate
+GC-38,Red Brass (C23000),Stainless Steel (316),Aerated Tap Water,2.0,0.25,Low
+GC-39,Carbon Steel (A36),Ni-Resist Type 1,Seawater (North Sea Cold),3.0,0.09,Low
+GC-40,Magnesium (AZ31B),Zinc (Pure),NaCl Brine (3.5% Lab),2.0,0.57,Severe
+GC-41,Stainless Steel (304),Super Duplex (2507),Ferric Chloride (6% ASTM G48),3.0,0.07,Pitting Accelerated
+GC-42,Aluminum (6061-T6),Brass (C26000),Aerated Tap Water,2.5,0.39,High
+GC-43,Carbon Steel (AISI 1018),Monel 400,Seawater (Surface Tropical),6.0,0.55,Severe
+GC-44,Chrome-Moly Steel (P22),Stainless Steel (347),Geothermal Brine,3.0,0.51,High
+GC-45,Zinc (Pure),Cast Iron (Gray),Soil (Saline Marsh),5.0,0.32,Sacrificial Protection

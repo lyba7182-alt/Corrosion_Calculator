@@ -1,0 +1,46 @@
+specimen_id,material,environment,initial_mass_g,final_mass_g,area_cm2,exposure_days
+WL-01,Carbon Steel (AISI 1018),Aerated Tap Water,50.420,49.810,25.0,14
+WL-02,Carbon Steel (AISI 1018),NaCl Brine (3.5% Lab),50.110,49.120,25.0,14
+WL-03,Carbon Steel (AISI 1018),HCl Solution (0.1M),49.950,46.420,25.0,7
+WL-04,Carbon Steel (AISI 1018),Seawater (Surface Tropical),51.020,49.350,25.0,21
+WL-05,Carbon Steel (A36),Soil (Moist Loam),62.300,61.450,30.0,30
+WL-06,Carbon Steel (A36),Industrial SO2 Atmosphere,61.800,60.720,30.0,60
+WL-07,Carbon Steel (AISI 1045),Sweet Oilfield Brine (CO2),48.500,45.890,24.0,14
+WL-08,Weathering Steel (Corten A),Rural Atmosphere,55.200,54.980,28.0,90
+WL-09,Weathering Steel (Corten A),Industrial SO2 Atmosphere,55.400,54.710,28.0,90
+WL-10,Cast Iron (Gray),Seawater (Stagnant Deep),70.150,68.220,32.0,30
+WL-11,Cast Iron (Ductile),Soil (Wet Clay Anaerobic),68.900,67.110,32.0,45
+WL-12,Alloy Steel (AISI 4140),H2SO4 Solution (0.5M),52.100,47.350,25.0,5
+WL-13,Stainless Steel (304),Aerated Tap Water,54.800,54.796,25.0,30
+WL-14,Stainless Steel (304),Seawater (Surface Tropical),55.120,55.040,25.0,30
+WL-15,Stainless Steel (304),Ferric Chloride (6% ASTM G48),54.900,53.450,25.0,3
+WL-16,Stainless Steel (316),Seawater (Surface Tropical),55.600,55.585,25.0,30
+WL-17,Stainless Steel (316L),Simulated Body Fluid (SBF),42.100,42.097,20.0,28
+WL-18,Stainless Steel (316L),H2SO4 Solution (0.5M),55.300,54.910,25.0,14
+WL-19,Duplex Stainless (2205),NaCl Brine (Hot 60C),53.400,53.380,25.0,21
+WL-20,Super Duplex (2507),Ferric Chloride (6% Hot),53.800,53.760,25.0,7
+WL-21,Stainless Steel (410),NaCl Brine (3.5% Lab),51.200,50.540,25.0,14
+WL-22,Stainless Steel (430),Synthetic Acid Rain,50.800,50.740,25.0,30
+WL-23,Aluminum (1100),Distilled Water (Aerated),18.400,18.392,20.0,30
+WL-24,Aluminum (6061-T6),Seawater (Surface Tropical),22.150,21.980,20.0,21
+WL-25,Aluminum (6061-T6),NaOH Solution (1.0M),22.300,18.150,20.0,2
+WL-26,Aluminum (5083),Seawater (North Sea Cold),21.850,21.790,20.0,30
+WL-27,Aluminum (2024-T3),NaCl Brine (3.5% Lab),23.100,22.690,20.0,14
+WL-28,Aluminum (7075-T6),Marine Coastal Atmosphere,23.500,23.310,20.0,45
+WL-29,Copper (C11000 ETP),Seawater (Surface Tropical),64.800,64.590,24.0,30
+WL-30,Copper (C11000 ETP),Aerated Tap Water,64.500,64.440,24.0,30
+WL-31,Copper (C11000 ETP),Ammonia Solution (5%),64.200,62.450,24.0,7
+WL-32,Cartridge Brass (C26000),Cooling Tower Recirculating,60.100,59.780,24.0,21
+WL-33,Naval Brass (C46400),Seawater (Surface Tropical),59.400,59.260,24.0,30
+WL-34,Aluminum Bronze (C95400),Brackish Estuary Water,54.200,54.110,24.0,30
+WL-35,Cupronickel 90-10 (C70600),Seawater (Surface Tropical),65.100,65.030,24.0,30
+WL-36,Cupronickel 70-30 (C71500),Desalination Reject Brine,65.400,65.340,24.0,30
+WL-37,Nickel 200,NaOH Solution (10% Hot),63.900,63.860,24.0,21
+WL-38,Monel 400,Seawater (Surface Tropical),63.200,63.160,24.0,30
+WL-39,Inconel 625,Geothermal Brine,60.500,60.492,24.0,30
+WL-40,Hastelloy C-276,HCl Solution (1.0M),64.100,64.040,24.0,14
+WL-41,Titanium (Grade 2),Seawater (Surface Tropical),32.400,32.399,24.0,60
+WL-42,Titanium (Grade 2),Hypochlorite Bleach (500 ppm),32.500,32.498,24.0,30
+WL-43,Zinc (Pure),Seawater (Surface Tropical),48.200,47.310,22.0,14
+WL-44,Zinc (Pure),Soil (Saline Marsh),48.500,47.420,22.0,21
+WL-45,Magnesium (AZ31B),NaCl Brine (3.5% Lab),14.200,11.850,20.0,7
