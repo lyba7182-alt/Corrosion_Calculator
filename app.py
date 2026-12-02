@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+from frontend.home import render_home
+from frontend.dashboard import render_dashboard
 from pathlib import Path
 
 from calc.weight_loss import calculate_weight_loss_rate
@@ -13,7 +15,33 @@ st.set_page_config(
     page_icon="⚙️",
     layout="wide"
 )
+# ==========================================
+# CORROTECH PAGE NAVIGATION
+# ==========================================
 
+if "page" not in st.session_state:
+    st.session_state.page = "Home"
+
+if "selected_tool" not in st.session_state:
+    st.session_state.selected_tool = None
+
+
+# Landing Page
+if st.session_state.page == "Home":
+
+    render_home()
+    st.stop()
+
+
+# Dashboard
+elif st.session_state.page == "Dashboard":
+
+    render_dashboard()
+    st.stop()
+
+
+# Analysis page:
+# Existing corrosion calculators will run below.
 DATA_DIR = Path(__file__).parent / "data"
 
 
