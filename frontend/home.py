@@ -10,6 +10,84 @@ from frontend.components import (
 )
 
 
+
+def render_team_section():
+
+    section_heading(
+        "Meet Our Team",
+        "The people contributing to the development of CorroTech."
+    )
+
+    team = [
+        {
+            "name": "Laiba Naeem",
+            "role": "Project Lead & Full-Stack Developer",
+            "icon": "💻"
+        },
+        {
+            "name": "Muhammad Anas",
+            "role": "Documentation",
+            "icon": "📄"
+        },
+        {
+            "name": "Ayesha",
+            "role": "Presentation",
+            "icon": "📊"
+        },
+        {
+            "name": "Iram",
+            "role": "Team Member",
+            "icon": "👩‍🔬"
+        },
+        {
+            "name": "Ibrahim",
+            "role": "Team Member",
+            "icon": "👨‍🔬"
+        }
+    ]
+
+    columns = st.columns(3)
+
+    for index, member in enumerate(team):
+
+        with columns[index % 3]:
+
+            card_html = f"""
+            <div style="
+                background-color: #10243D;
+                border: 1px solid #1E3A5F;
+                border-radius: 14px;
+                padding: 25px 15px;
+                text-align: center;
+                min-height: 155px;
+                margin-bottom: 18px;
+            ">
+
+                <div style="font-size: 32px;">
+                    {member['icon']}
+                </div>
+
+                <h3 style="
+                    color: #F1F5F9;
+                    font-size: 19px;
+                    margin: 12px 0 8px 0;
+                ">
+                    {member['name']}
+                </h3>
+
+                <p style="
+                    color: #38BDF8;
+                    font-size: 14px;
+                    margin: 0;
+                ">
+                    {member['role']}
+                </p>
+
+            </div>
+            """
+
+            st.html(card_html)
+
 def render_home():
 
     # Load design
@@ -118,6 +196,13 @@ def render_home():
         "Our goal is to provide an accessible engineering tool "
         "for students, researchers and materials professionals."
     )
+
+    st.write("")
+
+    # Meet Our Team
+    render_team_section()
+
+    st.write("")
 
     # Footer
     render_footer()
