@@ -1,0 +1,158 @@
+/* MAIN APPLICATION */
+.stApp {
+    background-color: #071426;
+    color: #F1F5F9;
+    font-family: 'Inter', sans-serif;
+}
+
+/* HEADER */
+header[data-testid="stHeader"] {
+    background: #071426;
+}
+
+/* MAIN CONTENT */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1400px;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background-color: #0B1D33;
+    border-right: 1px solid #1E3A5F;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #F1F5F9 !important;
+    font-weight: 700 !important;
+}
+
+p, label {
+    color: #B8C7D9;
+}
+
+/* BRAND */
+.accent {
+    color: #38BDF8;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #38BDF8;
+    letter-spacing: 2px;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(135deg, #102A48, #071426);
+    border: 1px solid #1E4975;
+    border-radius: 18px;
+    padding: 55px 40px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #B8C7D9;
+    line-height: 1.8;
+}
+
+/* ANALYSIS CARDS */
+.tool-card {
+    background: #10243D;
+    border: 1px solid #1E3A5F;
+    border-radius: 15px;
+    padding: 25px;
+    min-height: 185px;
+    transition: 0.3s ease;
+}
+
+.tool-card:hover {
+    border-color: #38BDF8;
+    transform: translateY(-4px);
+}
+
+.tool-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.tool-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.tool-card p {
+    color: #A9BCD2;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background-color: #0EA5E9;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 22px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.stButton > button:hover {
+    background-color: #38BDF8;
+    color: #071426;
+    border: none;
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #10243D;
+    color: #F1F5F9;
+    border-color: #315477;
+    border-radius: 8px;
+}
+
+/* METRICS */
+div[data-testid="stMetric"] {
+    background-color: #10243D;
+    border: 1px solid #1E3A5F;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #1E3A5F;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #8FA6C0;
+    padding: 30px 10px;
+    border-top: 1px solid #1E3A5F;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
